@@ -14,7 +14,7 @@
 
 ### Thành viên Nhóm 10
 
-| STT | Họ và tên | Mã sinh viên |
+| STT | Họ và tên |
 | :---: | :--- | :---: |
 | 1 | Nguyễn Lĩnh Long Nhật
 | 2 | Lô Vũ Phong
