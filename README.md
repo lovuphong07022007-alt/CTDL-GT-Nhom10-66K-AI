@@ -16,9 +16,9 @@
 
 | STT | Họ và tên | Mã sinh viên |
 | :---: | :--- | :---: |
-| 1 | Nguyễn Lĩnh Long Nhật | `255748020110262` |
-| 2 | Lô Vũ Phong | `255748020110243` |
-| 3 | Nguyễn Hồng Quân | `255748020110254` |
+| 1 | Nguyễn Lĩnh Long Nhật
+| 2 | Lô Vũ Phong
+| 3 | Nguyễn Hồng Quân
 
 ---
 
